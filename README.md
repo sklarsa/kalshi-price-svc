@@ -67,6 +67,11 @@ Build the image:
 docker build -t kalshi-questdb:latest .
 ```
 
+Build and push from GitHub Actions:
+
+- Run the manual `docker-build` workflow from the Actions tab.
+- It publishes `ghcr.io/<owner>/kalshi-price-svc:<short-sha>` to GitHub Container Registry.
+
 Run it against QuestDB on the same Docker network:
 
 ```bash
