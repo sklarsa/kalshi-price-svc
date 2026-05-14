@@ -1,0 +1,30 @@
+[project]
+name = "kalshi-betting"
+version = "0.1.0"
+description = "Ingest Kalshi market data into QuestDB"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cryptography>=48.0.0",
+    "httpx>=0.28.1",
+    "questdb>=4.1.0",
+    "websockets>=16.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.12",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = [
+    "B",
+    "E",
+    "F",
+    "I",
+    "UP",
+]

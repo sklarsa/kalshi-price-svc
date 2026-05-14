@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+__pycache__/
+*.py[co]
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+wheels/
+*.egg-info/
+.agents/
+.codex/
